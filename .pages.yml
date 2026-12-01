@@ -1,0 +1,12 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: home
+    label: 首页内容
+    type: file
+    path: index.html
+    fields:
+      - name: body
+        label: 页面代码
+        type: code
