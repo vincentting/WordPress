@@ -1,11 +1,11 @@
 {
-  "siteTitle": "YUYU 品牌展示站",
-  "bannerTitle": "欢迎来到我们的官方网站",
-  "bannerSubtitle": "专注高品质定制产品与全球供应",
+  "siteTitle": "Yuyu toys",
+  "bannerTitle": "howdy!!!",
+  "bannerSubtitle": "one stop toys sotre",
   "bannerImage": "/images/pic01.jpg",
   "items": [
     {
-      "title": "系列一：定制鞋花与配饰",
+      "title": "shoes charms& cutey pins",
       "description": "支持 3D 立体印刷、夜光、镭射等多种工艺定制。",
       "image": "/images/pic02.jpg"
     },
