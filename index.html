@@ -3,6 +3,23 @@
     .then(res => res.json())
     .then(data => {
       if (data.siteTitle) document.title = data.siteTitle;
+      const banner = document.getElementById('banner');
+      if (banner && data.bannerImage) {
+        banner.style.backgroundImage = `url("${data.bannerImage}")`;
+        banner.style.backgroundSize = 'cover';
+        banner.style.backgroundPosition = 'center';
+      }
+      const h2 = document.querySelector('#banner header h2');
+      const p = document.querySelector('#banner header p');
+      if (h2 && data.bannerTitle) h2.textContent = data.bannerTitle;
+      if (p && data.bannerSubtitle) p.textContent = data.bannerSubtitle;
+    })
+    .catch(() => {});
+</script>
+  fetch('/data.json?t=' + Date.now())
+    .then(res => res.json())
+    .then(data => {
+      if (data.siteTitle) document.title = data.siteTitle;
 
       const banner = document.querySelector('#banner, .banner, header');
       if (banner && data.bannerImage) {
