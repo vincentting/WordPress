@@ -3,16 +3,19 @@
     .then(res => res.json())
     .then(data => {
       if (data.siteTitle) document.title = data.siteTitle;
-      const banner = document.getElementById('banner');
+
+      const banner = document.querySelector('#banner, .banner, header');
       if (banner && data.bannerImage) {
         banner.style.backgroundImage = `url("${data.bannerImage}")`;
         banner.style.backgroundSize = 'cover';
         banner.style.backgroundPosition = 'center';
       }
-      const h2 = document.querySelector('#banner header h2');
-      const p = document.querySelector('#banner header p');
+
+      const h2 = document.querySelector('#banner h2, .banner h2, #header h1 a');
       if (h2 && data.bannerTitle) h2.textContent = data.bannerTitle;
+
+      const p = document.querySelector('#banner p, .banner p');
       if (p && data.bannerSubtitle) p.textContent = data.bannerSubtitle;
     })
-    .catch(() => {});
+    .catch(err => console.error('加载 data.json 失败:', err));
 </script>
